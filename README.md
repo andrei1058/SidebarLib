@@ -1,6 +1,5 @@
 ### Sidebar library for Minecraft plugins.
 This is a NMS based scoreboard library for Minecraft plugins (spigot, paper).  
-[![Discord](https://discordapp.com/api/guilds/201345265821679617/widget.png?style=shield)](https://discord.gg/XdJfN2X)
 
 **NOTICE:** Sidebar scores were removed from the right from version sidebar-v_1_20_R3.
 
@@ -237,7 +236,7 @@ footers.add(new SidebarLineAnimated(new String[]{
 ));
 
 LinkedList<PlaceholderProvider> placeholders = new LinkedList<>();
-placeholders.add(new PlaceholderProvider("{server}", () -> "andrei1058.dev"));
+placeholders.add(new PlaceholderProvider("{server}", () -> "andrei1058.com"));
 
 TabHeaderFooter tab = new TabHeaderFooter(headers, footers, placeholders);
 
@@ -261,11 +260,11 @@ Since 1.20.3 we can replace sidebar score numbers with string placeholders. You 
 <repositories>
     <repository>
         <id>andrei1058-snapshots</id>
-        <url>https://repo.andrei1058.dev/snapshots/</url>
+        <url>https://repo.andrei1058.com/snapshots/</url>
     </repository>
     <repository>
         <id>andrei1058-releases</id>
-        <url>https://repo.andrei1058.dev/releases/</url>
+        <url>https://repo.andrei1058.com/releases/</url>
     </repository>
 </repositories>
 ```
@@ -289,4 +288,4 @@ Since 1.20.3 we can replace sidebar score numbers with string placeholders. You 
 Created with <3 by Andrei Dascălu (andrei1058)
 
 # Contact
-[![Discord Server](https://discordapp.com/api/guilds/201345265821679617/widget.png?style=banner3)](https://discord.gg/XdJfN2X)
+For help, [open a ticket on GitHub](https://github.com/andrei1058/SidebarLib/issues) or email [andrew.dascalu@gmail.com](mailto:andrew.dascalu@gmail.com).
